@@ -1,0 +1,9 @@
+# Dependencias (se instalan solas en el servidor)
+node_modules/
+
+# Secretos: NUNCA subir el token
+.env
+
+# Imágenes temporales subidas (se borran solas)
+uploads/*
+!uploads/.gitkeep

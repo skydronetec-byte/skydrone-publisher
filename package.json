@@ -1,0 +1,17 @@
+{
+  "name": "skydrone-publisher",
+  "version": "0.1.0",
+  "description": "Servidor intermedio de SkyDrone Tech: publica en Facebook Page + Instagram Business via Graph API de Meta. El token vive aquí (no en la app).",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

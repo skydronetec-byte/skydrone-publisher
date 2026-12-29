@@ -1,0 +1,20 @@
+# Render Blueprint — despliega el servidor de publicación de SkyDrone.
+# Al conectar este repositorio en Render, detecta este archivo y crea el servicio solo.
+services:
+  - type: web
+    name: skydrone-publicar
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: GRAPH_VERSION
+        value: v23.0
+      # Estos 3 los pones TÚ en Render (pestaña Environment) con tus datos de Meta:
+      - key: PAGE_ID
+        sync: false
+      - key: IG_USER_ID
+        sync: false
+      - key: PAGE_ACCESS_TOKEN
+        sync: false
+      # PUBLIC_BASE_URL no hace falta: en Render se detecta sola (RENDER_EXTERNAL_URL).
